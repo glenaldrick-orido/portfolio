@@ -38,7 +38,8 @@ document.querySelectorAll(".tabs a").forEach((tab) => {
 const galleryConfig = {
     quiz1: [
         { src: "images/quiz1-front-dcit26.jpg", alt: "Quiz 1 front page" },
-        { src: "images/quiz1-back-dcit26.jpg", alt: "Quiz 1 back page" }
+        { src: "images/quiz1-back-dcit26.jpg", alt: "Quiz 1 back page" },
+        { src: "images/quiz1-dcit26.jpg", alt: "Quiz 1 attempt history" }
     ],
     midterm: [
         { src: "images/midterm-dcit26.jpg", alt: "Midterm front page" }
@@ -49,8 +50,22 @@ const galleryConfig = {
     quiz3: [
         { src: "images/quiz3-dcit26.jpg", alt: "Quiz 3 front page" }
     ],
+    quiz4: [
+        { src: "images/quiz4-dcit26.jpg", alt: "Quiz 4 attempt history" }
+    ],
+    quiz5: [
+        { src: "images/quiz5-dcit26.jpg", alt: "Quiz 5 attempt history" }
+    ],
     longquiz: [
         { src: "images/long-quiz-dcit26.jpg", alt: "Long Quiz front page" }
+    ],
+    projecteval: [
+        { src: "images/project-eval1.jpg", alt: "Project QA evaluation form, first page" },
+        { src: "images/project-eval2.jpg", alt: "Project QA evaluation form, second page" }
+    ],
+    projectgrade: [
+        { src: "images/project-grade1.jpg", alt: "Project grading sheet, first page" },
+        { src: "images/project-grade2.jpg", alt: "Project grading sheet, second page" }
     ]
 };
 const preloadedGalleryImages = new Map(
